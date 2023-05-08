@@ -1,3 +1,5 @@
+# Cypress  vs  Kraken
+
 ## Kraken 
 ### Pros
 * Permite probar varios escenarios a la vez con múltiples usuarios.
