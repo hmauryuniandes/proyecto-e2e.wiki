@@ -1,6 +1,6 @@
 |Escenario| Herramienta de Pruebas | Resultado | Observación |
 |:----|:----|:----|:----|
-|ES001| Kraken |  |  |
+|ES001| Kraken |   |  |
 |ES002| Kraken |  |  |
 |ES003| Kraken |  |  |
 |ES004| Kraken |  |  |
@@ -20,11 +20,11 @@
 |ES018| Kraken |  |  |
 |ES019| Kraken |  |  |
 |ES020| Kraken |  |  |
-|ES001| Cypress |  |  |
-|ES002| Cypress |  |  |
-|ES003| Cypress |  |  |
-|ES004| Cypress |  |  |
-|ES005| Cypress |  |  |
+|ES001| Cypress | Paso |  |
+|ES002| Cypress | Fallo | En el paso para abrir el profile se encontró un elemento diferente. La prueba fue ajustada para generar el reporte |
+|ES003| Cypress | Fallo | Después de guardar el post el botón para ir atrás tiene un selector diferente. La prueba fue ajustada para generar el reporte.|
+|ES004| Cypress | Fallo |  |
+|ES005| Cypress | Fallo | Después de guardar el post el botón para ir atrás tiene un selector diferente. La prueba fue ajustada para generar el reporte.|
 |ES006| Cypress |  |  |
 |ES007| Cypress |  |  |
 |ES008| Cypress |  |  |
