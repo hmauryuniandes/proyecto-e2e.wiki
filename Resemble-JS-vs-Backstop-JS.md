@@ -11,5 +11,8 @@
 
 # Backstop JS
 ## Pros
+* Fácil de instalar.
+* Permite la definición de varios escenarios para ser generados en el mismo reporte.
+* .
 
 ## Contras
