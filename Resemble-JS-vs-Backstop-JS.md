@@ -11,8 +11,12 @@
 
 # Backstop JS
 ## Pros
-* Fácil de instalar.
-* Permite la definición de varios escenarios para ser generados en el mismo reporte.
-* .
+* La instalación es sencilla y rápida.
+* Permite la definición de múltiples escenarios y su inclusión en un mismo informe, lo que facilita la visualización de resultados.
+* Los informes generados son dinámicos y permiten identificar rápidamente las pruebas que no pasan el umbral definido.
 
 ## Contras
+* La configuración inicial es bastante compleja.
+* Las instrucciones pueden resultar difíciles de modificar.
+* El proceso de ejecución puede ser lento con varias imágenes.
+
