@@ -20,6 +20,6 @@
 * Las instrucciones pueden resultar difíciles de modificar.
 * El proceso de ejecución puede ser lento con varias imágenes.
 
-#Conculsión
+# Conclusión
 
  
