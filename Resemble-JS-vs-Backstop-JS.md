@@ -1,9 +1,9 @@
 # Resemble JS
-### Pros
+## Pros
 
-### Contras
+## Contras
 
 # Backstop JS
-### Pros
+## Pros
 
-### Contras
+## Contras
