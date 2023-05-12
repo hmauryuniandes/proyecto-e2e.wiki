@@ -21,5 +21,9 @@
 * El proceso de ejecución puede ser lento con varias imágenes.
 
 # Conclusión
+Después de realizar pruebas con ambas herramientas de regresión visual, concluimos que ambas permiten una comparación rápida y eficiente de imágenes para encontrar diferencias. Sin embargo, Resemble JS requiere más conocimientos técnicos y experiencia en JavaScript para su uso y configuración, mientras que Backstop JS además de conocimientos en JavaScript, requiere la modificación de archivos JSON para su configuración inicial.
 
+En nuestro caso, encontramos más fácil de entender y usar Resemble JS para nuestras necesidades específicas. Aunque Backstop JS por defecto genera informes dinámicos para identificar pruebas que no pasen el umbral definido, pudimos crear un desarrollo en Resemble JS que nos permitió ver la comparación de manera similar.
+
+En resumen, la elección de la herramienta de regresión visual dependerá del nivel de experiencia en programación y las necesidades específicas del proyecto. Es importante evaluar cuidadosamente las ventajas y desventajas de cada herramienta antes de tomar una decisión final.
  
