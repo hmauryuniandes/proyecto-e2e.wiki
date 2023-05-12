@@ -1,3 +1,5 @@
+# Ghost 3.41.1 vs Ghost 4.44.0
+
 |Escenario| Herramienta de Pruebas | Resultado | Observación |
 |:----|:----|:----|:----|
 |ES001| Kraken |   |  |
