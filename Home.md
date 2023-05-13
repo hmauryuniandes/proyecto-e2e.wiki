@@ -3,4 +3,5 @@
 
 # Semana 6 
 ### [Resultados pruebas nueva versión](Resultados-ejecución-de-pruebas-nueva-versión)
-### [Resembel JS vs Backstop JS](Resemble-JS-vs-Backstop-JS)
+### [Resemble JS vs Backstop JS](Resemble-JS-vs-Backstop-JS)
+### Vídeo: 
