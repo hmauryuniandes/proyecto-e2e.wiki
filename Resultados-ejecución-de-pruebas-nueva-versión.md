@@ -22,7 +22,6 @@
 |ES018| Kraken | Falló | En el paso I expand profile options no encuentra el elemento ('.gh-nav-bottom > div.pointer')|
 |ES019| Kraken | Falló  | En el paso I navigate to config. Se cambiaron las rutas para acceder al menu de configuracion y diseño |
 |ES020| Kraken | Falló  | En el paso I navigate to config. Se cambiaron las rutas para acceder al menu de configuracion y diseño |
-
 |ES001| Cypress | Paso |  |
 |ES002| Cypress | Falló | En el paso para abrir el profile se encontró un elemento diferente. La prueba fue ajustada para generar el reporte |
 |ES003| Cypress | Falló | Después de guardar el post el botón para ir atrás tiene un selector diferente. La prueba fue ajustada para generar el reporte.|
