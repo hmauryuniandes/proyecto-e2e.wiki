@@ -5,7 +5,7 @@
 |ES001| Kraken | Paso |  |
 |ES002| Kraken | Falló | En el paso para abrir el profile se encontró un elemento diferente. La prueba fue ajustada para generar el reporte |
 |ES003| Kraken | Falló | Después de guardar el post el botón para ir atrás tiene un selector diferente. La prueba fue ajustada para generar el reporte.|
-|ES004| Kraken | Falló |  |
+|ES004| Kraken | Falló | Después de guardar el post el botón para ir atrás tiene un selector diferente. La prueba fue ajustada para generar el reporte. |
 |ES005| Kraken | Falló | Después de guardar el post el botón para ir atrás tiene un selector diferente. La prueba fue ajustada para generar el reporte.|
 |ES006| Kraken | Falló  | En el paso I write a title. Se cambio el page object para que ubicara el titulo de la pagina |
 |ES007| Kraken | Falló  | En el paso I click on first page. Se cambio la etiqueta que identificaba las paginas en el page object |
