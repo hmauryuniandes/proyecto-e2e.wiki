@@ -25,7 +25,7 @@
 |ES001| Cypress | Paso |  |
 |ES002| Cypress | Falló | En el paso para abrir el profile se encontró un elemento diferente. La prueba fue ajustada para generar el reporte |
 |ES003| Cypress | Falló | Después de guardar el post el botón para ir atrás tiene un selector diferente. La prueba fue ajustada para generar el reporte.|
-|ES004| Cypress | Falló |  |
+|ES004| Cypress | Falló | Después de guardar el post el botón para ir atrás tiene un selector diferente. La prueba fue ajustada para generar el reporte.|
 |ES005| Cypress | Falló | Después de guardar el post el botón para ir atrás tiene un selector diferente. La prueba fue ajustada para generar el reporte.|
 |ES006| Cypress | Falló  | Cuando intenta escribir el titulo. El placeholder cambió |
 |ES007| Cypress | Falló  | Cuando intenta acceder a la primera pagina. La etiqueta que identifica cada pagina cambió |
