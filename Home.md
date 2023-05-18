@@ -5,3 +5,7 @@
 ### [Resultados pruebas nueva versión](Resultados-ejecución-de-pruebas-nueva-versión)
 ### [Resemble JS vs Backstop JS](Resemble-JS-vs-Backstop-JS)
 ### Vídeo: https://youtu.be/j9c9ZZGMadk
+
+# Semana 7 
+
+###[Escenario](Escenarios-con-estrategias-de-generaci%C3%B3n-de-datos)
