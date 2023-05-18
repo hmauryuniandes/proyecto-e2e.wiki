@@ -9,6 +9,7 @@
 |ES007|Cambiar título y descripción del blog usando Cypress |A priori| Fredy |
 |ES008|Cambiar solo el título del blog usando Cypress |Aleatorios| Fredy |
 |ES009|Cambiar solo la descripción del blog usando Cypress |Aleatorios| Fredy |
+|ES010|Cambiar título y descripción del blog usando Cypress |Aleatorios| Fredy |
 |ES090|Crear page y publicarla. Usando Cypress|Datos A priori|Santiago|
 |ES091|Crear page y publicarla. Usando Cypress|Datos Pseudo Aleatorios Dinamicos|Santiago|
 |ES092|Crear page y publicarla. Usando Cypress|Datos Aleatorios|Santiago|
