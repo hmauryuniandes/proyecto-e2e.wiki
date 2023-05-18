@@ -8,4 +8,4 @@
 
 # Semana 7 
 
-###[Escenario](Escenarios-con-estrategias-de-generaci%C3%B3n-de-datos)
+### [Escenarios](Escenarios-con-estrategias-de-generaci%C3%B3n-de-datos)
