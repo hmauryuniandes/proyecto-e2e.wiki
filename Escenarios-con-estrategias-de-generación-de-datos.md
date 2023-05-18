@@ -14,6 +14,10 @@
 |ES012|Cambiar Full Name en el perfil usando Cypress |Datos Aleatorios| Fredy |
 |ES013|Cambiar Slug en el perfil usando Cypress |Datos A priori| Fredy |
 |ES014|Cambiar Slug en el perfil usando Cypress |Datos Aleatorios| Fredy |
+|ES015|Cambiar Facebook en el perfil usando Cypress |Datos A priori| Fredy |
+|ES016|Cambiar Facebook en el perfil usando Cypress |Datos Aleatorios| Fredy |
+|ES017|Cambiar Twitter en el perfil usando Cypress |Datos A priori| Fredy |
+|ES018|Cambiar Twitter en el perfil usando Cypress |Datos Aleatorios| Fredy |
 |ES090|Crear page y publicarla. Usando Cypress|Datos A priori|Santiago|
 |ES091|Crear page y publicarla. Usando Cypress|Datos Pseudo Aleatorios Dinamicos|Santiago|
 |ES092|Crear page y publicarla. Usando Cypress|Datos Aleatorios|Santiago|
