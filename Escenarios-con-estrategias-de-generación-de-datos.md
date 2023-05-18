@@ -1,8 +1,12 @@
 | Escenario | Descripción | Estrategia | Responsable |
 |-----------|-------------|------------|-------------|
-|ES001|Credenciales validas|Datos A priori| Fredy |
-||||
-||||
+|ES001|Ingreso de credenciales invalidas y luego credenciales validas para hacer login usando Cypress|Datos A priori| Fredy |
+|ES002|Ingreso de credenciales invalidas y luego credenciales validas para hacer login usando Cypress|Datos Pseudo Aleatorios Dinámicos| Fredy |
+|ES003|Ingreso de credenciales invalidas y luego credenciales validas para hacer login usando Cypress|Datos Aleatorios| Fredy |
+|ES004|Cambiar solo el título del blog usando Cypress |A priori| Fredy |
+|ES005|Cambiar solo la descripción del blog usando Cypress |A priori| Fredy |
+|ES006|Cambiar título y descripción del blog con campos en blanco usando Cypress|A priori| Fredy |
+|ES007|Cambiar título y descripción del blog usando Cypress |A priori| Fredy |
 |ES090|Crear page y publicarla. Usando Cypress|Datos A priori|Santiago|
 |ES091|Crear page y publicarla. Usando Cypress|Datos Pseudo Aleatorios Dinamicos|Santiago|
 |ES092|Crear page y publicarla. Usando Cypress|Datos Aleatorios|Santiago|
