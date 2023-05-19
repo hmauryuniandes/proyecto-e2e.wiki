@@ -18,7 +18,8 @@
 |ES016|Cambiar Facebook en el perfil usando Cypress |Datos Aleatorios| Fredy |
 |ES017|Cambiar Twitter en el perfil usando Cypress |Datos A priori| Fredy |
 |ES018|Cambiar Twitter en el perfil usando Cypress |Datos Aleatorios| Fredy |
-|ES031|Crear tag usando Cypress |Datos A priori| Monica |
+|ES031|Crear tag título de una lista definida usando Cypress |Datos A priori| Monica |
+|ES032|Crear tag título aleatorio usando Cypress |Datos Aleatorios| Monica |
 |ES090|Crear page y publicarla. Usando Cypress|Datos A priori|Santiago|
 |ES091|Crear page y publicarla. Usando Cypress|Datos Pseudo Aleatorios Dinamicos|Santiago|
 |ES092|Crear page y publicarla. Usando Cypress|Datos Aleatorios|Santiago|
