@@ -43,6 +43,36 @@
 |ES111|Configurar un nuevo elemento de menu secundario con una página nueva y probar navegación en el sitio para el nuevo elemento. Usando Kraken|Datos A priori|Santiago|
 |ES112|Configurar un nuevo elemento de menu secundario con una página nueva y probar navegación en el sitio para el nuevo elemento. Usando Kraken|Datos Pseudo Aleatorios Dinamicos|Santiago|
 |ES113|Configurar un nuevo elemento de menu secundario con una página nueva y probar navegación en el sitio para el nuevo elemento. Usando Kraken|Datos Aleatorios|Santiago|
+|ES061|     |Datos A priori|Humberto|
+|ES062|     |Datos A priori|Humberto|
+|ES063|     |Datos A priori|Humberto|
+|ES064|     |Datos A priori|Humberto|
+|ES065|     |Datos A priori|Humberto|
+|ES066|     |Datos A priori|Humberto|
+|ES067|     |Datos A priori|Humberto|
+|ES068|     |Datos A priori|Humberto|
+|ES069|     |Datos A priori|Humberto|
+|ES070|     |Datos A priori|Humberto|
+|ES071|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES072|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES073|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES074|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES075|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES076|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES077|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES078|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES079|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES080|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
+|ES081|     |Datos Aleatorios|Humberto|
+|ES082|     |Datos Aleatorios|Humberto|
+|ES083|     |Datos Aleatorios|Humberto|
+|ES084|     |Datos Aleatorios|Humberto|
+|ES085|     |Datos Aleatorios|Humberto|
+|ES086|     |Datos Aleatorios|Humberto|
+|ES087|     |Datos Aleatorios|Humberto|
+|ES088|     |Datos Aleatorios|Humberto|
+|ES089|     |Datos Aleatorios|Humberto|
+|ES090|     |Datos Aleatorios|Humberto|
 ||||
 ||||
 ||||
