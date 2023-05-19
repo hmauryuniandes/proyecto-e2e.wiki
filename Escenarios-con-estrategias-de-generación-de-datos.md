@@ -43,36 +43,36 @@
 |ES111|Configurar un nuevo elemento de menu secundario con una página nueva y probar navegación en el sitio para el nuevo elemento. Usando Kraken|Datos A priori|Santiago|
 |ES112|Configurar un nuevo elemento de menu secundario con una página nueva y probar navegación en el sitio para el nuevo elemento. Usando Kraken|Datos Pseudo Aleatorios Dinamicos|Santiago|
 |ES113|Configurar un nuevo elemento de menu secundario con una página nueva y probar navegación en el sitio para el nuevo elemento. Usando Kraken|Datos Aleatorios|Santiago|
-|ES061|     |Datos A priori|Humberto|
-|ES062|     |Datos A priori|Humberto|
-|ES063|     |Datos A priori|Humberto|
-|ES064|     |Datos A priori|Humberto|
-|ES065|     |Datos A priori|Humberto|
-|ES066|     |Datos A priori|Humberto|
-|ES067|     |Datos A priori|Humberto|
-|ES068|     |Datos A priori|Humberto|
-|ES069|     |Datos A priori|Humberto|
-|ES070|     |Datos A priori|Humberto|
-|ES071|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES072|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES073|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES074|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES075|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES076|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES077|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES078|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES079|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES080|     |Datos Pseudo Aleatorios Dinamicos|Humberto|
-|ES081|     |Datos Aleatorios|Humberto|
-|ES082|     |Datos Aleatorios|Humberto|
-|ES083|     |Datos Aleatorios|Humberto|
-|ES084|     |Datos Aleatorios|Humberto|
-|ES085|     |Datos Aleatorios|Humberto|
-|ES086|     |Datos Aleatorios|Humberto|
-|ES087|     |Datos Aleatorios|Humberto|
-|ES088|     |Datos Aleatorios|Humberto|
-|ES089|     |Datos Aleatorios|Humberto|
-|ES090|     |Datos Aleatorios|Humberto|
+|ES061| Crear un post y publicarlo     | Datos A priori | Humberto | 
+|ES062| Editar un post    | Datos A priori | Humberto | 
+|ES063| Crear un post y Schedule en una fecha futura    | Datos A priori | Humberto | 
+|ES064| Crear un post y agregar una imagen al post    | Datos A priori | Humberto | 
+|ES065| Crear un post y editar la metadata   | Datos A priori | Humberto | 
+|ES066| Crear un post con una imagen y agregar un texto alternativo    | Datos A priori | Humberto | 
+|ES067| Crear un post y editar la description para agregar una embed URL    | Datos A priori | Humberto | 
+|ES068| Crear un post y editar la description para agregar un bookmark    | Datos A priori | Humberto | 
+|ES069| Crear un post y editar para Re-Schedule en otra fecha futura    | Datos A priori | Humberto | 
+|ES070| Crear un post y agregar un Fracmento (Excerpt)    | Datos A priori | Humberto | 
+|ES071| Crear un post y publicarlo    | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES072| Editar un post    | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES073| Crear un post y Schedule en una fecha futura    | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES074| Crear un post y agregar una imagen al post    | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES075| Crear un post y editar la metadata    | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES076| Crear un post con una imagen y agregar un texto alternativo    | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES077| Crear un post y editar la description para agregar una embed URL    | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES078| Crear un post y editar la description para agregar un bookmark      | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES079| Crear un post y editar para Re-Schedule en otra fecha futura    | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES080| Crear un post y agregar un Fracmento (Excerpt)    | Datos Pseudo Aleatorios Dinamicos | Humberto | 
+|ES081| Crear un post y publicarlo    | Datos Aleatorios | Humberto | 
+|ES082| Editar un post    | Datos Aleatorios | Humberto | 
+|ES083| Crear un post y Schedule en una fecha futura    | Datos Aleatorios | Humberto | 
+|ES084| Crear un post y agregar una imagen al post    | Datos Aleatorios | Humberto | 
+|ES085| Crear un post y editar la metadata    | Datos Aleatorios | Humberto | 
+|ES086| Crear un post con una imagen y agregar un texto alternativo    | Datos Aleatorios | Humberto | 
+|ES087| Crear un post y editar la description para agregar una embed URL    | Datos Aleatorios | Humberto | 
+|ES088| Crear un post y editar la description para agregar un bookmark      | Datos Aleatorios | Humberto | 
+|ES089| Crear un post y editar para Re-Schedule en otra fecha futura    | Datos Aleatorios | Humberto | 
+|ES090| Crear un post y agregar un Fracmento (Excerpt)    | Datos Aleatorios | Humberto | 
 ||||
 ||||
 ||||
