@@ -19,7 +19,26 @@
 |ES017|Cambiar Twitter en el perfil usando Cypress |Datos A priori| Fredy |
 |ES018|Cambiar Twitter en el perfil usando Cypress |Datos Aleatorios| Fredy |
 |ES031|Crear tag título de una lista definida usando Cypress |Datos A priori| Monica |
-|ES032|Crear tag título aleatorio usando Cypress |Datos Aleatorios| Monica |
+|ES032|Crear tag título con más de 191 caracteres usando Cypress |Datos Aleatorios| Monica |
+|ES033|Crear tag título con caracteres especiales usando Cypress |Datos A priori| Monica |
+|ES034|Crear tag título con 191 caracteres usando Cypress |Datos Aleatorios| Monica |
+|ES035|Crear tag con color lista usando Cypress |Datos A priori| Monica |
+|ES036|Crear tag con color hexadecimal usando Cypress |Datos Aleatorios| Monica |
+|ES037|Crear tag con slug generado correctamente usando Cypress |Datos Aleatorios| Monica |
+|ES038|Crear tag con slug con más de 186 caracteres usando Cypress |Datos Aleatorios| Monica |
+|ES039|Crear tag con slug con de 185 caracteres usando Cypress |Datos Aleatorios| Monica |
+|ES040|Crear tag con slug caracteres especiales usando Cypress |Datos A priori| Monica |
+|ES041|Crear tag con descripción caracteres especiales usando Cypress |Datos A priori| Monica |
+|ES042|Crear tag con descripción con más de 500 caracteres usando Cypress |Datos Aleatorios| Monica |
+|ES043|Crear tag con descripción con 500 caracteres usando Cypress |Datos Aleatorios| Monica |
+|ES044|Crear tag y modificar título usando Cypress |Datos A priori| Monica |
+|ES045|Crear tag y modificar slug usando Cypress |Datos A priori| Monica |
+|ES046|Crear tag y modificar color usando Cypress |Datos A priori| Monica |
+|ES047|Crear tag y modificar descripción usando Cypress |Datos A priori| Monica |
+|ES048|Crear tag y modificar título usando Cypress |Datos Aleatorios| Monica |
+|ES049|Crear tag y modificar slug usando Cypress |Datos Aleatorios | Monica |
+|ES050|Crear tag y modificar color usando Cypress |Datos Aleatorios | Monica |
+|ES051|Crear tag y modificar descripción usando Cypress |Datos Aleatorios| Monica |
 |ES061| Crear un post y publicarlo     | Datos A priori | Humberto | 
 |ES062| Editar un post    | Datos A priori | Humberto | 
 |ES063| Crear un post y Schedule en una fecha futura    | Datos A priori | Humberto | 
