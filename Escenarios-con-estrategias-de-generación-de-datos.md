@@ -7,9 +7,9 @@
 |ES005|Cambiar solo la descripción del blog usando Cypress |A priori| Fredy |
 |ES006|Cambiar título y descripción del blog con campos en blanco usando Cypress|A priori| Fredy |
 |ES007|Cambiar título y descripción del blog usando Cypress |A priori| Fredy |
-|ES008|Cambiar solo el título del blog usando Cypress |Aleatorios| Fredy |
-|ES009|Cambiar solo la descripción del blog usando Cypress |Aleatorios| Fredy |
-|ES010|Cambiar título y descripción del blog usando Cypress |Aleatorios| Fredy |
+|ES008|Cambiar solo el título del blog usando Cypress |Datos Aleatorios| Fredy |
+|ES009|Cambiar solo la descripción del blog usando Cypress |Datos Aleatorios| Fredy |
+|ES010|Cambiar título y descripción del blog usando Cypress |Datos Aleatorios| Fredy |
 |ES011|Cambiar Full Name en el perfil usando Cypress |Datos A priori| Fredy |
 |ES012|Cambiar Full Name en el perfil usando Cypress |Datos Aleatorios| Fredy |
 |ES013|Cambiar Slug en el perfil usando Cypress |Datos A priori| Fredy |
@@ -18,6 +18,9 @@
 |ES016|Cambiar Facebook en el perfil usando Cypress |Datos Aleatorios| Fredy |
 |ES017|Cambiar Twitter en el perfil usando Cypress |Datos A priori| Fredy |
 |ES018|Cambiar Twitter en el perfil usando Cypress |Datos Aleatorios| Fredy |
+|ES019|Inyectar estilo en la sección de code-injection usando Cypress |Datos A priori| Fredy |
+|ES020|Inyectar estilo en la sección de code-injection usando Cypress |Datos Aleatorios| Fredy |
+|ES021|Cambiar solo el título del blog usando Cypress |Pseudo-aleatorio| Fredy |
 |ES031|Crear tag título de una lista definida usando Cypress |Datos A priori| Monica |
 |ES032|Crear tag título con más de 191 caracteres usando Cypress |Datos Aleatorios| Monica |
 |ES033|Crear tag título con caracteres especiales usando Cypress |Datos A priori| Monica |
