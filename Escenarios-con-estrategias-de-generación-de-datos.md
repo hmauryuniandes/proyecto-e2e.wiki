@@ -25,6 +25,9 @@
 |ES023|Cambiar la página de publicación (twitter) del blog usando Cypress |Datos A priori| Fredy |
 |ES024|utilizando un enfoque negativo cambiar la página de publicación (twitter) del blog usando Cypress |Datos Aleatorios| Fredy |
 |ES025|Cambiar la página de publicación (twitter) del blog usando Cypress |Datos Aleatorios| Fredy |
+|ES026|Ingresar una biografía con más de 200 caracteres en el perfil del usuario usando Cypress |Datos Pseudo-aleatorios| Fredy |
+|ES027|Ingresar una biografía con menos de 200 caracteres en el perfil del usuario usando Cypress |Datos A priori| Fredy |
+|ES028|Ingresar una biografía con menos de 200 caracteres en el perfil del usuario usando Cypress |Datos Aleatorios| Fredy |
 |ES031|Crear tag título de una lista definida usando Cypress |Datos A priori| Monica |
 |ES032|Crear tag título con más de 191 caracteres usando Cypress |Datos Aleatorios| Monica |
 |ES033|Crear tag título con caracteres especiales usando Cypress |Datos A priori| Monica |
