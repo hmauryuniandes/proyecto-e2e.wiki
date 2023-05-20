@@ -42,6 +42,15 @@
 |ES049|Crear tag y modificar slug usando Cypress |Datos Aleatorios | Monica |
 |ES050|Crear tag y modificar color usando Cypress |Datos Aleatorios | Monica |
 |ES051|Crear tag y modificar descripción usando Cypress |Datos Aleatorios| Monica |
+|ES052| Crear tag con url en la opción meta data usando Cypress |Datos A priori| Monica |
+|ES053| Crear tag con url con caracteres especiales en la opción meta data usando Cypress |Datos A priori| Monica |
+|ES054| Crear tag con url en la opción meta data usando Cypress |Datos Aleatorios| Monica |
+|ES055| Crear tag con meta-title con más de 70 caracteres en la opción meta data usando Cypress |Datos Aleatorios| Monica |
+|ES056| Ingreso de credenciales invalidas y validas usando Kraken |Datos Aleatorios| Monica |
+|ES057| Crear tag usando Kraken |Datos Aleatorios| Monica |
+|ES058| Editar nombre tag campo nombre usando Kraken |Datos Aleatorios| Monica |
+|ES059| Asignar tag a un post usando Kraken |Datos Aleatorios| Monica |
+|ES060| Asignar tag a una página usando Kraken |Datos Aleatorios| Monica |
 |ES061| Crear un post y publicarlo     | Datos A priori | Humberto | 
 |ES062| Editar un post    | Datos A priori | Humberto | 
 |ES063| Crear un post y Schedule en una fecha futura    | Datos A priori | Humberto | 
