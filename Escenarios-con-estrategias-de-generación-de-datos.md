@@ -28,6 +28,8 @@
 |ES026|Ingresar una biografía con más de 200 caracteres en el perfil del usuario usando Cypress |Datos Pseudo-aleatorios| Fredy |
 |ES027|Ingresar una biografía con menos de 200 caracteres en el perfil del usuario usando Cypress |Datos A priori| Fredy |
 |ES028|Ingresar una biografía con menos de 200 caracteres en el perfil del usuario usando Cypress |Datos Aleatorios| Fredy |
+|ES029|Cambiar ubicación de residencia en el perfil del usuario usando Cypress |Datos A priori| Fredy |
+|ES030|Cambiar ubicación de residencia en el perfil del usuario usando Cypress |Datos Aleatorios| Fredy |
 |ES031|Crear tag título de una lista definida usando Cypress |Datos A priori| Monica |
 |ES032|Crear tag título con más de 191 caracteres usando Cypress |Datos Aleatorios| Monica |
 |ES033|Crear tag título con caracteres especiales usando Cypress |Datos A priori| Monica |
