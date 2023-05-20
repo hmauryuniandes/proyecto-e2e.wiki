@@ -20,7 +20,10 @@
 |ES018|Cambiar Twitter en el perfil usando Cypress |Datos Aleatorios| Fredy |
 |ES019|Inyectar estilo en la sección de code-injection usando Cypress |Datos A priori| Fredy |
 |ES020|Inyectar estilo en la sección de code-injection usando Cypress |Datos Aleatorios| Fredy |
-|ES021|Cambiar solo el título del blog usando Cypress |Pseudo-aleatorio| Fredy |
+|ES021|Cambiar la fan page (facebook) del blog usando Cypress |Datos A priori| Fredy |
+|ES022|Cambiar la fan page (facebook) del blog usando Cypress |Datos Aleatorios| Fredy |
+|ES023|Cambiar la página de publicación (twitter) del blog usando Cypress |Datos A priori| Fredy |
+|ES024|Cambiar la página de publicación (twitter) del blog usando Cypress |Datos Aleatorios| Fredy |
 |ES031|Crear tag título de una lista definida usando Cypress |Datos A priori| Monica |
 |ES032|Crear tag título con más de 191 caracteres usando Cypress |Datos Aleatorios| Monica |
 |ES033|Crear tag título con caracteres especiales usando Cypress |Datos A priori| Monica |
