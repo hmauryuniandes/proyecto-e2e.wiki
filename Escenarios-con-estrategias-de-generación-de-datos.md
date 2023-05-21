@@ -105,7 +105,6 @@
 |ES103|Crear pagina con contenido vacio. Usando Cypress|Datos A priori|Santiago|
 |ES104|Crear pagina con contenido vacio. Usando Cypress|Datos Aleatorios|Santiago|
 |ES105|Crear pagina con titulo vacio. Usando Cypress|Datos A priori|Santiago|
-|ES106|Crear pagina con titulo . Usando Cypress|Datos Aleatorios|Santiago|
-||||
-||||
-||||
+|ES106|Crear pagina con titulo vacio. Usando Cypress|Datos Aleatorios|Santiago|
+|ES107|Crear pagina con titulo demasiaco largo. Usando Cypress|Datos Aleatorios|Santiago|
+|ES108|Crear pagina con contenido demasiado largo. Usando Cypress|Datos Aleatorios|Santiago|
