@@ -108,3 +108,5 @@
 |ES106|Crear pagina con titulo vacio. Usando Cypress|Datos Aleatorios|Santiago|
 |ES107|Crear pagina con titulo demasiaco largo. Usando Cypress|Datos Aleatorios|Santiago|
 |ES108|Crear pagina con contenido demasiado largo. Usando Cypress|Datos Aleatorios|Santiago|
+|ES109|Configurar un nuevo elemento de menu con titulo demasiado largo. Usando Cypress|Datos Aleatorios|Santiago|
+|ES110|Configurar un nuevo elemento de menu secundario con titulo demasiado largo. Usando Cypress|Datos Aleatorios|Santiago|
