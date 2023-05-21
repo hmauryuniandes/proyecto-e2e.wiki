@@ -116,3 +116,7 @@
 |ES114|Editar fecha de publicacion de una pagina, por una anterior. Usando Cypress|Datos Aleatorios|Santiago|
 |ES115|Editar fecha de publicacion de una pagina, por una posterior. Usando Cypress|Datos A priori|Santiago|
 |ES116|Editar fecha de publicacion de una pagina, por una posterior. Usando Cypress|Datos Aleatorios|Santiago|
+|ES117|Editar hora de publicacion de una pagina, por una anterior. Usando Cypress|Datos A priori|Santiago|
+|ES118|Editar hora de publicacion de una pagina, por una anterior. Usando Cypress|Datos Aleatorios|Santiago|
+|ES119|Editar hora de publicacion de una pagina, por una posterior. Usando Cypress|Datos A priori|Santiago|
+|ES120|Editar hora de publicacion de una pagina, por una posterior. Usando Cypress|Datos Aleatorios|Santiago|
