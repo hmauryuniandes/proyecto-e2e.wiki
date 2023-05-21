@@ -100,8 +100,8 @@
 |ES098|Configurar un nuevo elemento de menu secundario con una página nueva y probar navegación en el sitio para el nuevo elemento. Usando Cypress|Datos Aleatorios|Santiago|
 |ES099|Crear pagina con ulr erronea. Usando Cypress|Datos A priori|Santiago|
 |ES100|Crear pagina con ulr erronea. Usando Cypress|Datos Aleatorios|Santiago|
-|ES101|Crear pagina con ulr correcta. Usando Cypress|Datos A priori|Santiago|
-|ES102|Crear pagina con ulr correcta. Usando Cypress|Datos Aleatorios|Santiago|
+|ES101|Crear pagina con ulr que pueda ser embebida. Usando Cypress|Datos A priori|Santiago|
+|ES102|Crear pagina con ulr aleatoria. Usando Cypress|Datos Aleatorios|Santiago|
 ||||
 ||||
 ||||
