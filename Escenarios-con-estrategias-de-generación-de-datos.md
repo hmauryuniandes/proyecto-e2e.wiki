@@ -102,10 +102,10 @@
 |ES100|Crear pagina con ulr erronea. Usando Cypress|Datos Aleatorios|Santiago|
 |ES101|Crear pagina con ulr que pueda ser embebida. Usando Cypress|Datos A priori|Santiago|
 |ES102|Crear pagina con ulr aleatoria. Usando Cypress|Datos Aleatorios|Santiago|
-|ES103|Crear pagina con titulo vacio. Usando Cypress|Datos A priori|Santiago|
-|ES104|Crear pagina con titulo vacio. Usando Cypress|Datos Aleatorios|Santiago|
-|ES105|Crear pagina con contenido vacio. Usando Cypress|Datos A priori|Santiago|
-|ES106|Crear pagina con contenido. Usando Cypress|Datos Aleatorios|Santiago|
+|ES103|Crear pagina con contenido vacio. Usando Cypress|Datos A priori|Santiago|
+|ES104|Crear pagina con contenido vacio. Usando Cypress|Datos Aleatorios|Santiago|
+|ES105|Crear pagina con titulo vacio. Usando Cypress|Datos A priori|Santiago|
+|ES106|Crear pagina con titulo . Usando Cypress|Datos Aleatorios|Santiago|
 ||||
 ||||
 ||||
