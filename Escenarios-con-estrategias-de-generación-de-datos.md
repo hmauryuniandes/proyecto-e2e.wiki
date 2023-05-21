@@ -112,3 +112,7 @@
 |ES110|Configurar un nuevo elemento de menu secundario con titulo demasiado largo. Usando Cypress|Datos Aleatorios|Santiago|
 |ES111|Configurar un nuevo elemento de menu con titulo vacio. Usando Cypress|Datos A priori|Santiago|
 |ES112|Configurar un nuevo elemento de menu secundario con titulo vacio. Usando Cypress|Datos A priori|Santiago|
+|ES113|Editar fecha de publicacion de una pagina, por una anterior. Usando Cypress|Datos A priori|Santiago|
+|ES114|Editar fecha de publicacion de una pagina, por una anterior. Usando Cypress|Datos Aleatorios|Santiago|
+|ES115|Editar fecha de publicacion de una pagina, por una posterior. Usando Cypress|Datos A priori|Santiago|
+|ES116|Editar fecha de publicacion de una pagina, por una posterior. Usando Cypress|Datos Aleatorios|Santiago|
